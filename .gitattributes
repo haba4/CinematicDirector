@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.onnx binary
+shared/vendor/* -text
+shared/vendor/NOTICE.md text eol=lf
+montage/models/** -text
+montage/models/asr/model.bin filter=lfs diff=lfs merge=lfs -text
+montage/models/vision/model_quantized.onnx filter=lfs diff=lfs merge=lfs -text

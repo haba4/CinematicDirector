@@ -1,0 +1,7 @@
+# Bundled components
+
+- Local montage models (private working copies from the user's Astra archive, no film media): `montage/models/vision/model_quantized.onnx` and its tokenizer, CLIP, SHA-256 `0898a3facfdb27f0a041e57649b4989cfd094e4a0040d6ae75ed69917dfc7328` (Astra 6.3 xhigh-2, `.models/clip`); `montage/models/asr/model.bin`, tokenizer, vocabulary and configuration, multilingual faster-whisper, SHA-256 `d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9` (Astra 4, `Work/asr_model`). The digests identify the weights only. Original distribution terms and exact conversion versions were not included in those folders; verify before redistributing.
+- `music/Lumean`: local Python adapter copied from `D:/Cinematic/Tools/Lumean` (only `run.py` and `Provider/*.py`). No user profile or media included.
+- Silero VAD, Silero Team, version 6.3, `silero_vad/data/silero_vad.onnx` from the PyPI wheel. MIT, see `Silero-LICENSE.txt`.
+- YAMNet, Google LLC. ONNX conversion from `https://huggingface.co/mydubber-org/yamnet-onnx`, SHA-256 `844ee869ca5426d12c6aa1876280c40099487bda74827da1ccbeeaffbe7143dd`. Apache 2.0, `YAMNet-LICENSE.txt`. AudioSet labels, Google, CC BY 4.0, unchanged `yamnet_class_map.csv` from `https://github.com/tensorflow/models/tree/master/research/audioset/yamnet`. License: `https://creativecommons.org/licenses/by/4.0/`.
+- Lucide icons, `lucide-static` rendered as colored PNGs for Tk. See `Lucide-LICENSE.txt`.
